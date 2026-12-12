@@ -1,0 +1,8 @@
+{
+  "name": "Academic Leadership Profile",
+  "description": "An editorial single-page academic leadership profile showcasing institutional vision, scholarly initiatives, interactive expertise visualization, and verified contributions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
